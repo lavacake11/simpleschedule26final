@@ -47,4 +47,8 @@ form.addEventListener("submit", function (event) {
   // Everything is OK!
   hideError();
   alert("Form looks good! (Nothing is checked against a database yet.)");
+    // Successful login: redirect to another page
+    res.redirect('/dashboard');
+ 
 });
+
